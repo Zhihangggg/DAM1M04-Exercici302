@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  {{> header}}
+  <title>Inici</title>
+</head>
+<body>
+  {{> menu}}
+  <main>
+    <h1>Benvingut/da</h1>
+    <h2>Pel·lícules</h2>
+    <ul>
+      {{#each movies}}
+        <li>{{title}} ({{release_year}})</li>
+      {{/each}}
+    </ul>
+    <h2>Categories</h2>
+    <ul>
+      {{#each categories}}
+        <li>{{name}}</li>
+      {{/each}}
+    </ul>
+  </main>
+  {{> footer}}
+</body>
+</html>

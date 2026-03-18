@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  {{> header}}
+  <title>Pel·lícules</title>
+</head>
+<body>
+  {{> menu}}
+  <main>
+    <h1>Pel·lícules</h1>
+    {{#each movies}}
+    <div class="card">
+      <h2>{{title}} ({{release_year}})</h2>
+      <p>{{description}}</p>
+      <p><strong>Actors:</strong> {{actors}}</p>
+    </div>
+    {{/each}}
+  </main>
+  {{> footer}}
+</body>
+</html>

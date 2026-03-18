@@ -1,0 +1,25 @@
+{
+  "name": "dam1m04-exercici302",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zhihangggg/DAM1M04-Exercici302.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Zhihangggg/DAM1M04-Exercici302/issues"
+  },
+  "homepage": "https://github.com/Zhihangggg/DAM1M04-Exercici302#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.6",
+    "mysql2": "^3.20.0"
+  }
+}
